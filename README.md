@@ -55,5 +55,3 @@ Here are a few projects that demonstrate my ability to build scalable, data-driv
 ![](https://nirzak-streak-stats.vercel.app/?user=duranalberto&theme=dark&hide_border=true)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=duranalberto&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
 
-### 🏅 Trophies
-![](https://github-profile-trophy.vercel.app/?username=duranalberto&theme=radical&no-frame=false&no-bg=true&margin-w=4)
