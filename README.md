@@ -1,4 +1,4 @@
-# Hi there, I'm Santiago! 👋
+# Hi there, I'm Alberto! 👋
 
 [![Open to Work](https://img.shields.io/badge/Status-Open_to_Work-success?style=for-the-badge&logo=briefcase)](https://linkedin.com/in/duranalberto)
 
@@ -47,11 +47,3 @@ Here are a few projects that demonstrate my ability to build scalable, data-driv
 **Tech:** Python, CLI
 * A financial valuation tool supporting multiple methodologies including Discounted Cash Flow (DCF), Price-to-Earnings (PE), and Return on Equity (ROE).
 * Features suitability checks and a CLI interface for rapid financial analysis.
-
----
-
-## 🏆 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=duranalberto&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=duranalberto&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=duranalberto&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
-
